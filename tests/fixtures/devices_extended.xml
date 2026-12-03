@@ -1,0 +1,5 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/"><s:Body>
+<m:GetAttachDevice2Response xmlns:m="urn:NETGEAR-ROUTER:service:DeviceInfo:1"><NewAttachDevice>
+<Device><IP>172.16.4.42</IP><Name>Fixture speaker</Name><MAC>02:00:00:00:00:42</MAC><ConnectionType>2.4GHz</ConnectionType><Linkspeed>72</Linkspeed><DeviceBrand>Sonos</DeviceBrand><DeviceModel>ZonePlayer ZP100</DeviceModel><DeviceType>23</DeviceType><DeviceTypeNameV2>Smart Speaker</DeviceTypeNameV2><DeviceModelUserSet>false</DeviceModelUserSet><DeviceTypeUserSet>false</DeviceTypeUserSet><NameUserSet>true</NameUserSet><Upload>123</Upload><Download>456</Download><SSID>Never retain this field</SSID><Password>fixture-never-retain</Password></Device>
+<Device><IP>172.16.4.43</IP><Name>&lt;Unknown&gt;</Name><MAC>00:11:22:33:44:55</MAC><ConnectionType>Wired</ConnectionType><Linkspeed>unknown</Linkspeed><DeviceModel>Unknown</DeviceModel><DeviceTypeNameV2>--</DeviceTypeNameV2><DeviceBrand></DeviceBrand></Device>
+</NewAttachDevice></m:GetAttachDevice2Response><ResponseCode>000</ResponseCode></s:Body></s:Envelope>

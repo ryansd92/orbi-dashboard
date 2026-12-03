@@ -1,0 +1,43 @@
+# Copy to config.local.toml (chmod 600); keep all credentials on this machine.
+# This router works via www.orbilogin.net; that hostname requires pinned TLS.
+# Start with the private IP until an independently verified pin has been supplied.
+router_host = "172.16.0.1"
+router_port = 443
+username = "admin"
+password_source = "keychain" # macOS: provision with `orbi keychain-provision`
+password = "" # Must stay empty in Keychain mode. File mode uses a local-only password.
+database = ".local/orbi.sqlite3"
+# null/unknown timezone is represented by an empty string until checked in the UI.
+router_timezone = ""
+tls_mode = "system" # system | pinned | insecure (explicit router-only exception)
+certificate_sha256 = "" # SHA-256 DER leaf fingerprint verified independently in Firefox
+soap_login = "v2" # v1 only if explicitly selected; no automatic login-method sweep
+devices_adapter = "basic" # basic | extended; GetAttachDevice2 tested on this RBR40 for model/type/brand
+enabled = ["info", "devices"]
+logs_interval = 60
+status_interval = 120
+config_interval = 3600
+retention_days = 90
+timeout = 8
+# Enable optional allowlisted operations only after reading docs/CAPABILITIES.md.
+# enabled = ["info", "devices", "satellites", "wan", "uptime", "logs", "traffic", "config"]
+# satellites: reviewed GetAllSatellites read; shares the status interval (120s).
+# Web logs: first confirm the read-only page and selector in your authenticated UI.
+logs_adapter = "soap" # soap | http | firefox
+logs_path = ""
+logs_selector = "textarea"
+logs_newest_first = true
+# Firefox cannot enforce a TLS pin on every connection. It requires system trust,
+# or this separate, explicit origin-isolated certificate exception.
+firefox_insecure = false
+telegram_enabled = false # Run `orbi telegram-setup` locally to pair and enable.
+telegram_return_after_misses = 1 # Successful consecutive absent device snapshots before a return alert.
+telegram_disconnect_after_misses = 2 # Confirm departure after this many successful absent snapshots.
+firmware_checks_enabled = false # Opt in to public NETGEAR catalog reads; model only, no credentials.
+firmware_check_interval = 86400 # Daily; accepted range 1–7 days. Never installs firmware.
+internet_checks_enabled = false # Opt in: ICMP to Cloudflare 1.1.1.1 and Google 8.8.8.8.
+internet_check_interval = 60 # One ping per destination; three missed rounds before warning.
+
+# Live router logs are always encrypted; there is no plaintext switch.
+# Run scripts/build_log_keychain.py, then `orbi logs-setup` in your terminal.
+# The random key lives only in its dedicated Keychain item, never in this file.

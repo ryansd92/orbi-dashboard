@@ -1,0 +1,9 @@
+{
+  "_fixture": "Synthetic public download-center response, reduced to reviewed fields",
+  "productAsset": {"product": "RBR40", "EOLStatus": true},
+  "meta": {"code": 200},
+  "Downloads": [
+    {"Title": "RBR40 Firmware Version 2.7.6.6", "DownloadType": "Firmware", "LatestVersion": true, "Language": "en_US", "ReleaseNotesKB": "https://kb.netgear.com/000070458/"},
+    {"Title": "RBR40 Firmware Version 2.7.5.6", "DownloadType": "Firmware", "LatestVersion": false, "Language": "en_US"}
+  ]
+}

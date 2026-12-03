@@ -1,0 +1,14 @@
+[Unit]
+Description=Orbi Observer localhost dashboard
+
+[Service]
+Type=simple
+WorkingDirectory=%h/github/orbi-dashboard
+ExecStart=%h/github/orbi-dashboard/.venv/bin/orbi serve
+Restart=always
+RestartSec=10
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

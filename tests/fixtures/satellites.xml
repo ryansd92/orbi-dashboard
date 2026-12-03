@@ -1,0 +1,13 @@
+<!-- Synthetic identities and values; structure follows the reviewed response. -->
+<Envelope><Body><GetAllSatellitesResponse><CurrentSatellites>
+  <satellite><SignalStrength>-68</SignalStrength><Hop>1</Hop><BHConnStatus>2</BHConnStatus>
+    <IP>172.16.4.2</IP><DeviceName>Upstairs landing</DeviceName><MAC>02:00:00:00:01:01</MAC>
+    <ModelName>RBW30</ModelName><SerialNumber>SYNTHETIC-NOT-RETAINED</SerialNumber>
+    <FWVersion>V2.6.2.6</FWVersion><ParentMac>02:00:00:00:01:00</ParentMac><BHConnType>5GHz</BHConnType>
+    <LightingLEDBrightnessStatus>100</LightingLEDBrightnessStatus><AvsSupport>0</AvsSupport>
+  </satellite>
+  <satellite><SignalStrength>-58</SignalStrength><Hop>1</Hop><BHConnStatus>2</BHConnStatus>
+    <IP>172.16.4.3</IP><DeviceName>Garden room</DeviceName><MAC>02:00:00:00:01:02</MAC>
+    <ModelName>RBW30</ModelName><FWVersion>V2.6.2.6</FWVersion><ParentMac>02:00:00:00:01:00</ParentMac><BHConnType>5GHz</BHConnType>
+  </satellite>
+</CurrentSatellites></GetAllSatellitesResponse><ResponseCode>000</ResponseCode></Body></Envelope>
